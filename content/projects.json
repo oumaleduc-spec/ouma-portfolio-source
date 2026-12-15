@@ -1,0 +1,35 @@
+[
+  {
+    "category": "Data",
+    "title": {
+      "en": "City signals",
+      "fr": "Signaux urbains"
+    },
+    "description": {
+      "en": "A fictional dashboard exploring city activity.",
+      "fr": "Un tableau de bord fictif sur les activités urbaines."
+    }
+  },
+  {
+    "category": "Web",
+    "title": {
+      "en": "Studio archive",
+      "fr": "Archives du studio"
+    },
+    "description": {
+      "en": "A bilingual digital publishing concept.",
+      "fr": "Un concept de publication numérique bilingue."
+    }
+  },
+  {
+    "category": "Data",
+    "title": {
+      "en": "Audience lab",
+      "fr": "Laboratoire audience"
+    },
+    "description": {
+      "en": "An illustrative segmentation experiment.",
+      "fr": "Une expérimentation illustrative de segmentation."
+    }
+  }
+]
